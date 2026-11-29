@@ -1,0 +1,3 @@
+include src/tokenmeter/prices.json
+include README.md
+include LICENSE
