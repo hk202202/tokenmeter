@@ -1,0 +1,53 @@
+{
+  "_notice": "EXAMPLE PRICES for verification only. These are NOT live OpenAI, Anthropic, or Amazon Bedrock rates. Replace this table or pass --prices before using the numbers for real spend.",
+  "_cache_note": "If cache_read or cache_write is omitted, that rate falls back to the model's input price (no read discount and no write premium).",
+  "currency": "USD",
+  "unit": "per_million_tokens",
+  "defaults": {
+    "input": 1.0,
+    "output": 2.0,
+    "cache_read": 0.1,
+    "cache_write": 1.25
+  },
+  "aliases": {
+    "claude-3-5-sonnet-latest": "claude-3-5-sonnet",
+    "claude-3-5-haiku-latest": "claude-3-5-haiku",
+    "gpt-4o-mini-2024-07-18": "gpt-4o-mini"
+  },
+  "models": {
+    "gpt-4o-mini": {
+      "input": 0.15,
+      "output": 0.60,
+      "cache_read": 0.075
+    },
+    "gpt-4o": {
+      "input": 2.50,
+      "output": 10.00,
+      "cache_read": 1.25
+    },
+    "claude-3-5-haiku": {
+      "input": 0.80,
+      "output": 4.00,
+      "cache_read": 0.08,
+      "cache_write": 1.00
+    },
+    "claude-3-5-sonnet": {
+      "input": 3.00,
+      "output": 15.00,
+      "cache_read": 0.30,
+      "cache_write": 3.75
+    },
+    "amazon.nova-micro-v1:0": {
+      "input": 0.035,
+      "output": 0.14,
+      "cache_read": 0.00875,
+      "cache_write": 0.04375
+    },
+    "amazon.nova-lite-v1:0": {
+      "input": 0.06,
+      "output": 0.24,
+      "cache_read": 0.015,
+      "cache_write": 0.075
+    }
+  }
+}
